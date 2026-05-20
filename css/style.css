@@ -1,0 +1,304 @@
+/*
+* Prefixed by https://autoprefixer.github.io
+* PostCSS: v7.0.29,
+* Autoprefixer: v9.7.6
+* Browsers: last 4 version
+*/
+
+/*******************************************home**********************************************/
+
+* {
+  font-family: "Segoe UI Light";
+}
+
+/* html{
+scroll-behavior: smooth;
+} */
+
+/**** */
+
+
+/* *********
+html{
+scroll-behavior: smooth;
+} */
+
+
+.optionsSide{
+  padding: 20px;
+}
+body{
+  overflow: hidden;
+}
+
+
+.options{
+  display: flex;
+  position: fixed;
+  top: 50%;
+  left:-320px;
+  z-index: 9999;
+  align-items: flex-start;
+}
+
+
+#typed{
+  font-size: 5rem;
+}
+.options i{
+  border: 1px solid #17a2b8;
+  padding: 10px;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.options ul{
+  display: flex;
+  list-style-type: none;
+}
+.options li{
+  width: 30px;
+  height: 30px;
+  /* background-color: red; */
+  margin: 5px;
+  cursor: pointer;
+}
+
+
+.options img{
+  width: 40px;
+  cursor: pointer;
+}
+.navbar{
+  transition: all 1s;
+}
+
+
+.navbar a {
+  color: #fff;
+  -webkit-transition: all 1s;
+  -o-transition: all 1s;
+  transition: all 1s;
+}
+.navbar a:hover {
+  color: #ff206e;
+}
+.home {
+  height: 100vh;
+  background-image: url(../imagess/bg.jpg);
+  background-size: 100% 100%;
+  position: relative;
+  transition: all 1s;
+}
+.home i {
+  margin: 10px;
+  padding: 10px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  color: #fff;
+}
+.social-icons {
+  position: absolute;
+  bottom: 10px;
+}
+.home h1 {
+  font-size: 2.5rem;
+  font-weight: 900;
+}
+.home .view {
+  color: #ff206e;
+}
+.heading h4 {
+  font-size: 2.5rem;
+  position: absolute;
+  letter-spacing: 10px;
+}
+/*****************************************about*************************************************/
+.about .creative {
+  color: #ff206e;
+  font-weight: 700;
+}
+
+.heading {
+  position: relative;
+}
+.heading h2 {
+  font-size: 5rem;
+  color: rgba(0, 0, 0, 0.1);
+  letter-spacing: 10px;
+}
+.about {
+  background-image: url(../imagess/light_dot.jpg);
+}
+.about .mail {
+  font-weight: 700;
+}
+.mail span {
+  text-decoration: underline;
+  cursor: pointer;
+}
+/***********************************blog********************************************/
+.blog span {
+  color: #ff206e;
+}
+.mybook {
+  position: absolute;
+  right: 10px;
+  top: -25px;
+  padding: 20px;
+  border-radius: 50%;
+  background-color: #fff;
+  -webkit-box-shadow: 0 3px 20px rgba(0, 0, 0, 0.15);
+          box-shadow: 0 3px 20px rgba(0, 0, 0, 0.15);
+}
+.blog {
+  background-image: url(../imagess/light_dot.jpg);
+}
+.blog .item {
+  background-color: #fff;
+}
+.blog .item img {
+  -webkit-transition: all 1s;
+  -o-transition: all 1s;
+  transition: all 1s;
+}
+
+.blog .item:hover img {
+  -webkit-transform: scale(1.1);
+      -ms-transform: scale(1.1);
+          transform: scale(1.1);
+}
+/************************************************testmonial******************************************************/
+#testmonial img {
+  width: 90px;
+  border-radius: 50%;
+  -webkit-transform: translateY(-45px);
+      -ms-transform: translateY(-45px);
+          transform: translateY(-45px);
+  border: 1px solid #fff;
+  -webkit-box-shadow: 0 3px 20px rgba(0, 0, 0, 0.3);
+          box-shadow: 0 3px 20px rgba(0, 0, 0, 0.3);
+}
+#testmonial .item {
+  border: 2px solid #f4f4f4;
+}
+.item h6 {
+  color: #ff206e;
+}
+#testmonial .carousel-indicators {
+  bottom: -50px;
+}
+#testmonial .carousel-indicators li {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #ff206e;
+}
+
+#testmonial .carousel-inner {
+  padding-top: 100px;
+}
+
+@media (max-width: 695px) {
+  #testmonial h2 {
+    font-size: 2rem;
+  }
+
+  #testmonial h3 {
+    font-size: 1rem;
+  }
+}
+
+i {
+  color: #ff206e !important;
+}
+
+
+
+#btn-up{
+position: fixed;
+bottom: 20px;
+right: 20px;
+z-index: 99;
+display: none;
+}
+
+/* html{
+scroll-behavior: smooth;
+} */
+
+/*body{
+overflow:hidden;
+}*/
+
+.nav-active{
+  background-color: #ff206e;
+}
+
+#loading{
+position: fixed;
+width: 100%;
+height: 100vh;
+left:0;
+top:0;
+background-color: #ff206e;
+z-index: 99999999;
+}
+
+
+
+.loader {
+  font-size: 48px;
+  display: inline-block;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  color: #263238;
+  box-sizing: border-box;
+  text-shadow: 0 0 2px #FFF, 0 0 1px #FFF, 0 0 1px #FFF;
+  letter-spacing: 2px;
+  position: relative;
+}
+.loader::after {
+  content: 'Osaka';
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #FFF;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+  animation: animloader 6s linear infinite;
+}
+
+@keyframes animloader {
+  0% {
+    width: 0%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+    
+
+/* width */
+::-webkit-scrollbar {
+  width: 20px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px grey; 
+  border-radius: 10px;
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #ff206e; 
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #d21658; 
+}
